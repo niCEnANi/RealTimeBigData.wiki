@@ -19,3 +19,4 @@ Step3: i) The reduceByKey is used to add the count if it encounters same sentenc
 
 ii) The output is sorted using sortedByKey. The output is sorted in alphabetical order.
 
+
