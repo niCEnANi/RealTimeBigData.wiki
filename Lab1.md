@@ -1,6 +1,6 @@
-# Real Time Big Data Lab1 Assignmnet:
+# Lab1 Assignmnet:
 
-## 1.Sentence count & sort program in scala using IntelliJ
+## Sentence count & sort program in scala using IntelliJ
 
 ![input](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab1/Screenshots/l1.PNG)
 
