@@ -9,5 +9,11 @@
 
 ### Output:
 
-The odd man out: 4
+![output](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab2/Screenshots/c2.PNG)
+
+Map Reduce Algorithm
+
+![mapreduce](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab2/Screenshots/c1.PNG)
+
+
 
