@@ -15,5 +15,7 @@ Map Reduce Algorithm
 
 ![mapreduce](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab2/Screenshots/c1.PNG)
 
+The idea is to find out the number count and then sort the numbers by count value. so the first value will be odd number. It can be accessed by the first() operation.
+
 
 
