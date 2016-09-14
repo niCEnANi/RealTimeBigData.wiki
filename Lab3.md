@@ -10,7 +10,13 @@ This Assignment involves
 
 * We have used the [Official Client Java library](https://github.com/Clarifai/clarifai-java) to access the API.
 
+  ![Code for Tags](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/c1.PNG)
+  
+  The code above gets the tags for all the main frames and stores in result list.
 
+  Sample Tags for a Main Frame:
+  
+  ![Tags](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/c2.PNG)
 
 3.Produce a new video by adding tags to the respective frames.
 
