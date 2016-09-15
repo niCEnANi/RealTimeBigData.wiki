@@ -1,4 +1,4 @@
-# Lab 3 Assignment- TEAM 2
+# Lab 3 Assignment- Team 2
 
 This Assignment involves
 
