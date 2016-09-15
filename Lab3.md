@@ -1,6 +1,14 @@
 # Lab 3 Assignment- Team 2
 
-This Assignment involves
+### Question:
+
+Implement a video application using shot transition (called the key frame detection) technique covered in Tutorial 3 for an interesting use-case related to your project. Construct a short video using key frames. Also, generate the metadata (such as video length, number of frames, main frames). 
+
+### Use Case:  
+Given a video of 4 minutes with 1000 frames is reduced to 1 minutes with 250 frames using video production and key frame detection.  
+
+
+### Implementation:
 
 **Step 1:** Given a video as a input, produce frames and then generate main frames by comparing frames.
 
