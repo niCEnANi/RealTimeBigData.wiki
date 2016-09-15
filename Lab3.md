@@ -32,7 +32,7 @@ Given a video of 4 minutes with 1000 frames is reduced to 1 minutes with 250 fra
 
 ![Video Reconstrution](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/c3.PNG)
 
-**Sample Output:**
+### Video Output and Screenshots:
 
 Video Output: [Click here to view the Video Output](https://www.youtube.com/watch?v=cM0oPsFxHUw&feature=youtu.be )
 
