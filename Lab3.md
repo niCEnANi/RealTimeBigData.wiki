@@ -12,7 +12,7 @@ This Assignment involves
 
   ![Code for Tags](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/c1.PNG)
   
-  The code above gets the tags for all the main frames and stores in results list. For each frame, we'll get 20 tags and their probability associated with the frame.
+  The code above gets the tags for all the main frames and stores in results list. For each frame, we'll get **20 tags **and their probability associated with the frame.
 
   Sample Tags for a Main Frame:
   
@@ -20,7 +20,7 @@ This Assignment involves
 
 **Step 3:** Produce a new video by adding tags to the respective frames.
 
-   We have added 6 out of 20 tags(based on the highest probability) for each main frame and constructed the new video. The following is the code snippet for the Video Reconstruction.      
+   We have added **6 out of 20** tags(based on the highest probability) for each main frame and constructed the new video. The following is the code snippet for the Video Reconstruction.      
 
 ![Video Reconstrution](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/c3.PNG)
 
@@ -28,7 +28,7 @@ This Assignment involves
 
 Video Output: [Click here to view the Video Output](https://www.youtube.com/watch?v=cM0oPsFxHUw&feature=youtu.be )
 
-The individual main frames from our video with the annotated tags from our program
+The individual main frames from our video with the annotated tags (**we have annotated the top 6 tags with most probability to each frame**) from our program
 
 
   ![picture 1](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/v1.PNG)
