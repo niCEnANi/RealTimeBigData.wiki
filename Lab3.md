@@ -26,6 +26,11 @@ This Assignment involves
 
 **Sample Output:**
 
+Video Output: [Click here to view the Video Output](https://www.youtube.com/watch?v=cM0oPsFxHUw&feature=youtu.be )
+
+The individual main frames from our video with the annotated tags from our program
+
+
   ![picture 1](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/v1.PNG)
 
   ![Picture 2](https://github.com/niCEnANi/RealTimeBigData/blob/master/Documentation/Lab3/Screenshots/v2.PNG)
