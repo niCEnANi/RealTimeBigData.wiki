@@ -12,7 +12,9 @@ related to your project.
 4.Impalement Storm topology for audio recognition
 # Implementation
 1. We've chosen audio samples and extracted audio features
-2.After extraction, we have developed a model using decision tree.
-3. Based on this model, we have tested random audio samples on this model.
-4.As the model is doing pretty good analysis, we have stored it in mongodb so that it can be reused in audio recognition process. 
 
+2.After extraction, we have developed a model using decision tree
+
+3. Based on this model, we have tested random audio samples on this model
+
+4.As the model is doing pretty good analysis, we have stored it in mongodb so that it can be reused in audio recognition process.
