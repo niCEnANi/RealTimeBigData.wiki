@@ -1,20 +1,13 @@
-# Question
-Development of Audio Classification Application: Implement an audio classification application for an interesting use-case 
-related to your project. 
+# Description
 
-1.Extract audio features either from audio streams from smartphone (e.g., android) or from videos
+In this lab assignment, we have extracted the audio features from the given input audio samples and these extracted features are later used for Audio Classification.
+In the below screenshot, we took few audio samples like bell, claps and fire alarm sound as the input and extracted their features into a text file i.e. Features.txt.
+Feature Extraction Output Screenshot:
 
-2.Send the audio features to Storm through Kafka as streaming data.
 
-3.Use your own Classification Model based on Random Forest / Decision Tree built on Spark MLlib with the audio features 
-(audio feature files) extracted from Client. Report F-Measure, Precision, Recall and Confusion Matrix. (Similar to Lab 5)
 
-4.Impalement Storm topology for audio recognition
-# Implementation
-1. We've chosen audio samples and extracted audio features
+Here, we use Spark machine learning libraries for processing the extracted features. The extracted features are taken as the training dataset. We used decision tree algorithm to build our model. We validated our model using the test dataset. Finally, our model successfully predicted the input data set.
+Audio Classification Screenshot:
 
-2. After extraction, we have developed a model using decision tree
 
-3. Based on this model, we have tested random audio samples on this model
-
-4. As the model is doing pretty good analysis, we have stored it in mongodb so that it can be reused in audio recognition process.
+Later, the Classification Model will be deployed into Mongo Lab and further audio processing will be done using Storm.
